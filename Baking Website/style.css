@@ -1,0 +1,258 @@
+
+body{
+    background-color: whitesmoke;
+    scroll-behavior: smooth;
+    line-height:1.50px;
+}
+
+.nav-bar{
+    width: 100%;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 120px;
+    background-color:chocolate;
+    position: fixed;
+}
+.brand{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+
+}
+.cta{
+    padding: 10px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 1.1 ease-in;
+    color:white;
+
+}
+.nav-btn{
+    padding: 10px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 1.1 ease-in;
+    background-color:white;
+    color: chocolate;
+
+}
+.nav-btn:hover{
+    background-color:lightsalmon;
+}
+.logo{
+    width: 80px;
+    height: 50px;
+    padding: 5px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    font-size: 15px;
+    font-weight: 800;
+}
+.carousel-inner{
+    width: 100%;
+    min-width: 80px;
+    height: 750px;
+}
+
+.row-one{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    
+    
+}
+.heading{
+    text-align: center;
+    color: chocolate;
+}
+
+.column-one{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+
+}
+
+.img-center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.teddy{
+    width: 40%;
+    height: 70%;
+    border-radius: 70%;
+}
+.row{
+    background-color:chocolate;
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.col{
+    background-color:whitesmoke;
+    width: 300px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.product{
+    width: 100%;
+    height: 85%;
+}
+.product-bg{
+    background-color: chocolate;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.nav-btn1{
+    padding: 10px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 1.1 ease-in;
+    background-color:white;
+    color: chocolate;
+    width: 100px;
+
+}
+.nav-btn1:hover{
+    background-color: lightsalmon;
+}
+.col h4{
+    background-color: whitesmoke;
+    color: chocolate;
+}
+.time{
+    width: 100%;
+    min-width: 80px;
+    height: 450px;
+    background-color: chocolate;
+    padding: 20px;
+}
+
+.ham{
+    padding: 2;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.can{
+    padding-bottom: 100px;
+}
+.gift{
+    width: 100%;
+    min-width: 80px;
+    height: 500px;
+    padding: 20px;
+}
+
+.hamb{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.img{
+    width: 400px;
+    height: 400px;
+    padding: 30px;
+    left: 200px;
+
+}
+.row1{
+    display: flex;
+    gap: 30px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.col{
+    background-color:whitesmoke;
+    width: 300px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.product{
+    width: 100%;
+    height: 85%;
+}
+.row1{
+    display: flex;
+    gap: 30px;
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.col{
+    background-color:whitesmoke;
+    width: 300px;
+    height: 350px;
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.product{
+    width: 100%;
+    height: 85%;
+}
+.he{
+    gap: 10px;
+    padding: 60px;
+}
+.Order{
+    text-align: center;
+
+}
+.btn-order{
+    width: 60px;
+    height: 60px;
+    padding: 10px;
+    background-color:chocolate;
+
+}
+.btn-order:hover{
+    background-color:white;
+}
+.row-end{
+    width: 100%;
+    min-width: 90px;
+    height:300px;
+    background-color: chocolate;
+}
+.nav-btn{
+    padding: 10px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 1.1 ease-in;
+    background-color:chocolate;
+    color: white;
+
+}
+.nav-btn:hover{
+    background-color: brown;
+}
+
+.footer{
+    background-color: chocolate;
+}
